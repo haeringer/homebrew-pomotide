@@ -1,6 +1,6 @@
 cask "pomotide" do
-  version "0.2.4"
-  sha256 "1810666a7918ad70e14764ddf420ae0d387345a331cb489c40c4820869842795"
+  version "0.3.0"
+  sha256 "92f5607c192d7edf8207ca84278698223150b9d3a284dd7fc2e26adf990c95ea"
 
   url "https://github.com/haeringer/pomotide/releases/download/v#{version}/PomoTide-#{version}.zip"
   name "PomoTide"
